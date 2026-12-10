@@ -1,0 +1,629 @@
+{
+ "institution": {
+  "name": "Davidson College",
+  "city": "Davidson, NC",
+  "state": "NC",
+  "kind": "private"
+ },
+ "plan": {
+  "id": "davidson-college-bs-computer-science",
+  "degree": "BS",
+  "major": "Computer Science",
+  "total_credits": 10,
+  "catalog_year": "2026-2027",
+  "source_url": "https://catalog.davidson.edu/preview_program.php?catoid=28&poid=1799&returnto=1340",
+  "notes": "This plan is collected in requirements_only form: the official Davidson College Catalog 2026-2027 publishes major requirements but no official semester sequence, so the requirements are recorded as a single block and this note discloses that no official semester sequence is published. Davidson College counts credit in COURSE UNITS, not semester hours: the catalog's Credit Definition states that Davidson courses (except two-credit intensive courses numbered 103) all carry one course credit, and one course credit is equivalent to four semester credits. Units below are Davidson course units, preserved as printed and NOT converted to semester hours. Graduation requires 32 courses total; this block records the published major requirements only. The catalog states the Computer Science major consists of 10 courses: 8 computer science courses (three core courses and five electives) and two mathematics courses; of the five electives at least one must come from Systems and at least one from Applications, the other three unrestricted. Major prerequisites printed separately from the 10-course total and not counted here: an introductory programming course (one of CSC 120, CSC 121, CSC 240, CSC 209, AP Computer Science A credit, or a passing placement-exam score) and MAT 111 or MAT 112. MAT 230 and CSC 221 should be completed before spring of the junior year. At most one independent study course may count toward the major and it cannot satisfy the Systems or Applications requirement. Transcribed 2026-12-09 via live browser from the official catalog program page listed as source_url; the 2026-2027 edition was confirmed on the catalog home page in the same session.",
+  "requirements_only": true,
+  "semesters": [
+   {
+    "n": 1,
+    "label": "Requirements",
+    "courses": [
+     {
+      "code": "CSC 221",
+      "title": "Data Structures",
+      "credits": 1,
+      "category": "major",
+      "choice": false,
+      "choice_note": "",
+      "options": [],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-0",
+      "xfer": []
+     },
+     {
+      "code": "CSC 250",
+      "title": "Computer Organization",
+      "credits": 1,
+      "category": "major",
+      "choice": false,
+      "choice_note": "",
+      "options": [],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-1",
+      "xfer": []
+     },
+     {
+      "code": "CSC 321",
+      "title": "Analysis of Algorithms",
+      "credits": 1,
+      "category": "major",
+      "choice": false,
+      "choice_note": "",
+      "options": [],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-2",
+      "xfer": []
+     },
+     {
+      "code": "MAT 140",
+      "title": "Multivariable and Discrete Mathematics (or MAT 150 Linear Algebra)",
+      "credits": 1,
+      "category": "major",
+      "choice": true,
+      "choice_note": "MAT 140 Multivariable and Discrete Mathematics OR MAT 150 Linear Algebra",
+      "options": [
+       {
+        "code": "MAT 140",
+        "title": "Multivariable and Discrete Mathematics",
+        "credits": 1
+       },
+       {
+        "code": "MAT 150",
+        "title": "Linear Algebra",
+        "credits": 1
+       }
+      ],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-3",
+      "xfer": []
+     },
+     {
+      "code": "MAT 230",
+      "title": "Sets and Proofs",
+      "credits": 1,
+      "category": "major",
+      "choice": false,
+      "choice_note": "",
+      "options": [],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-4",
+      "xfer": []
+     },
+     {
+      "code": "CSC SYS ELECTIVE",
+      "title": "Systems elective (choose one)",
+      "credits": 1,
+      "category": "major",
+      "choice": true,
+      "choice_note": "One elective from Systems: CSC 351, 352, 353, 354, 355, 356, 357, 359",
+      "options": [
+       {
+        "code": "CSC 351",
+        "title": "Operating Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 352",
+        "title": "Blockchains",
+        "credits": 1
+       },
+       {
+        "code": "CSC 353",
+        "title": "Database Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 354",
+        "title": "Applied Cryptography",
+        "credits": 1
+       },
+       {
+        "code": "CSC 355",
+        "title": "Compiler Design",
+        "credits": 1
+       },
+       {
+        "code": "CSC 356",
+        "title": "Computer Security",
+        "credits": 1
+       },
+       {
+        "code": "CSC 357",
+        "title": "Concurrent and Parallel Computing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 359",
+        "title": "Networks and Distributed Systems",
+        "credits": 1
+       }
+      ],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-5",
+      "xfer": []
+     },
+     {
+      "code": "CSC APP ELECTIVE",
+      "title": "Applications elective (choose one)",
+      "credits": 1,
+      "category": "major",
+      "choice": true,
+      "choice_note": "One elective from Applications: CSC 210, 361, 362, 363, 370, 371, 372, 374",
+      "options": [
+       {
+        "code": "CSC 210",
+        "title": "Mathematical Modeling (= MAT 210)",
+        "credits": 1
+       },
+       {
+        "code": "CSC 361",
+        "title": "Computer Graphics",
+        "credits": 1
+       },
+       {
+        "code": "CSC 362",
+        "title": "Data Visualization",
+        "credits": 1
+       },
+       {
+        "code": "CSC 363",
+        "title": "Human Computer Interaction",
+        "credits": 1
+       },
+       {
+        "code": "CSC 370",
+        "title": "Machine Reasoning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 371",
+        "title": "Machine Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 372",
+        "title": "Natural Language Processing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 374",
+        "title": "Deep Learning",
+        "credits": 1
+       }
+      ],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-6",
+      "xfer": []
+     },
+     {
+      "code": "CSC ELECTIVE 1",
+      "title": "Unrestricted computer science elective (choose one)",
+      "credits": 1,
+      "category": "major",
+      "choice": true,
+      "choice_note": "Unrestricted elective from the catalog's Applications, Systems, Theory, or Other elective lists; special topics CSC 381/382/383 may also qualify as printed",
+      "options": [
+       {
+        "code": "CSC 210",
+        "title": "Mathematical Modeling (= MAT 210)",
+        "credits": 1
+       },
+       {
+        "code": "CSC 361",
+        "title": "Computer Graphics",
+        "credits": 1
+       },
+       {
+        "code": "CSC 362",
+        "title": "Data Visualization",
+        "credits": 1
+       },
+       {
+        "code": "CSC 363",
+        "title": "Human Computer Interaction",
+        "credits": 1
+       },
+       {
+        "code": "CSC 370",
+        "title": "Machine Reasoning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 371",
+        "title": "Machine Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 372",
+        "title": "Natural Language Processing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 374",
+        "title": "Deep Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 351",
+        "title": "Operating Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 352",
+        "title": "Blockchains",
+        "credits": 1
+       },
+       {
+        "code": "CSC 353",
+        "title": "Database Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 354",
+        "title": "Applied Cryptography",
+        "credits": 1
+       },
+       {
+        "code": "CSC 355",
+        "title": "Compiler Design",
+        "credits": 1
+       },
+       {
+        "code": "CSC 356",
+        "title": "Computer Security",
+        "credits": 1
+       },
+       {
+        "code": "CSC 357",
+        "title": "Concurrent and Parallel Computing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 359",
+        "title": "Networks and Distributed Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 324",
+        "title": "Theory of Computation",
+        "credits": 1
+       },
+       {
+        "code": "CSC 329",
+        "title": "Cryptology",
+        "credits": 1
+       },
+       {
+        "code": "CSC 325",
+        "title": "Linear and Discrete Optimization",
+        "credits": 1
+       },
+       {
+        "code": "MAT 320",
+        "title": "Combinatorics",
+        "credits": 1
+       },
+       {
+        "code": "MAT 325",
+        "title": "Graph Theory",
+        "credits": 1
+       },
+       {
+        "code": "CSC 312",
+        "title": "Software Engineering",
+        "credits": 1
+       },
+       {
+        "code": "CSC 322",
+        "title": "Programming Languages",
+        "credits": 1
+       },
+       {
+        "code": "CSC 358",
+        "title": "Real-Time Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 315",
+        "title": "Numerical Analysis (= MAT 315)",
+        "credits": 1
+       }
+      ],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-7",
+      "xfer": []
+     },
+     {
+      "code": "CSC ELECTIVE 2",
+      "title": "Unrestricted computer science elective (choose one)",
+      "credits": 1,
+      "category": "major",
+      "choice": true,
+      "choice_note": "Unrestricted elective from the catalog's Applications, Systems, Theory, or Other elective lists; special topics CSC 381/382/383 may also qualify as printed",
+      "options": [
+       {
+        "code": "CSC 210",
+        "title": "Mathematical Modeling (= MAT 210)",
+        "credits": 1
+       },
+       {
+        "code": "CSC 361",
+        "title": "Computer Graphics",
+        "credits": 1
+       },
+       {
+        "code": "CSC 362",
+        "title": "Data Visualization",
+        "credits": 1
+       },
+       {
+        "code": "CSC 363",
+        "title": "Human Computer Interaction",
+        "credits": 1
+       },
+       {
+        "code": "CSC 370",
+        "title": "Machine Reasoning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 371",
+        "title": "Machine Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 372",
+        "title": "Natural Language Processing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 374",
+        "title": "Deep Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 351",
+        "title": "Operating Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 352",
+        "title": "Blockchains",
+        "credits": 1
+       },
+       {
+        "code": "CSC 353",
+        "title": "Database Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 354",
+        "title": "Applied Cryptography",
+        "credits": 1
+       },
+       {
+        "code": "CSC 355",
+        "title": "Compiler Design",
+        "credits": 1
+       },
+       {
+        "code": "CSC 356",
+        "title": "Computer Security",
+        "credits": 1
+       },
+       {
+        "code": "CSC 357",
+        "title": "Concurrent and Parallel Computing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 359",
+        "title": "Networks and Distributed Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 324",
+        "title": "Theory of Computation",
+        "credits": 1
+       },
+       {
+        "code": "CSC 329",
+        "title": "Cryptology",
+        "credits": 1
+       },
+       {
+        "code": "CSC 325",
+        "title": "Linear and Discrete Optimization",
+        "credits": 1
+       },
+       {
+        "code": "MAT 320",
+        "title": "Combinatorics",
+        "credits": 1
+       },
+       {
+        "code": "MAT 325",
+        "title": "Graph Theory",
+        "credits": 1
+       },
+       {
+        "code": "CSC 312",
+        "title": "Software Engineering",
+        "credits": 1
+       },
+       {
+        "code": "CSC 322",
+        "title": "Programming Languages",
+        "credits": 1
+       },
+       {
+        "code": "CSC 358",
+        "title": "Real-Time Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 315",
+        "title": "Numerical Analysis (= MAT 315)",
+        "credits": 1
+       }
+      ],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-8",
+      "xfer": []
+     },
+     {
+      "code": "CSC ELECTIVE 3",
+      "title": "Unrestricted computer science elective (choose one)",
+      "credits": 1,
+      "category": "major",
+      "choice": true,
+      "choice_note": "Unrestricted elective from the catalog's Applications, Systems, Theory, or Other elective lists; special topics CSC 381/382/383 may also qualify as printed",
+      "options": [
+       {
+        "code": "CSC 210",
+        "title": "Mathematical Modeling (= MAT 210)",
+        "credits": 1
+       },
+       {
+        "code": "CSC 361",
+        "title": "Computer Graphics",
+        "credits": 1
+       },
+       {
+        "code": "CSC 362",
+        "title": "Data Visualization",
+        "credits": 1
+       },
+       {
+        "code": "CSC 363",
+        "title": "Human Computer Interaction",
+        "credits": 1
+       },
+       {
+        "code": "CSC 370",
+        "title": "Machine Reasoning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 371",
+        "title": "Machine Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 372",
+        "title": "Natural Language Processing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 374",
+        "title": "Deep Learning",
+        "credits": 1
+       },
+       {
+        "code": "CSC 351",
+        "title": "Operating Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 352",
+        "title": "Blockchains",
+        "credits": 1
+       },
+       {
+        "code": "CSC 353",
+        "title": "Database Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 354",
+        "title": "Applied Cryptography",
+        "credits": 1
+       },
+       {
+        "code": "CSC 355",
+        "title": "Compiler Design",
+        "credits": 1
+       },
+       {
+        "code": "CSC 356",
+        "title": "Computer Security",
+        "credits": 1
+       },
+       {
+        "code": "CSC 357",
+        "title": "Concurrent and Parallel Computing",
+        "credits": 1
+       },
+       {
+        "code": "CSC 359",
+        "title": "Networks and Distributed Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 324",
+        "title": "Theory of Computation",
+        "credits": 1
+       },
+       {
+        "code": "CSC 329",
+        "title": "Cryptology",
+        "credits": 1
+       },
+       {
+        "code": "CSC 325",
+        "title": "Linear and Discrete Optimization",
+        "credits": 1
+       },
+       {
+        "code": "MAT 320",
+        "title": "Combinatorics",
+        "credits": 1
+       },
+       {
+        "code": "MAT 325",
+        "title": "Graph Theory",
+        "credits": 1
+       },
+       {
+        "code": "CSC 312",
+        "title": "Software Engineering",
+        "credits": 1
+       },
+       {
+        "code": "CSC 322",
+        "title": "Programming Languages",
+        "credits": 1
+       },
+       {
+        "code": "CSC 358",
+        "title": "Real-Time Systems",
+        "credits": 1
+       },
+       {
+        "code": "CSC 315",
+        "title": "Numerical Analysis (= MAT 315)",
+        "credits": 1
+       }
+      ],
+      "prereq": [],
+      "tccns": "",
+      "slot_id": "s1-9",
+      "xfer": []
+     }
+    ]
+   }
+  ],
+  "content_hash": "8dc71ae3eb214250c0598575edbd0c4b7706275b6eed3d27ed7c7f967950abc9",
+  "last_verified": "2026-12-10"
+ }
+}
